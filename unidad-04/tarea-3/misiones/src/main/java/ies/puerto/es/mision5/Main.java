@@ -1,7 +1,7 @@
 package ies.puerto.es.mision5;
 
 /**
- * @author RhazarDev
+ * @author belopher
  * @version 1.0.1
  */
 public final class Main {

@@ -4,7 +4,7 @@ import java.util.Objects;
 import java.util.UUID;
 
 /**
- * @author RhazarDev
+ * @author belopher
  * @version 1.0.1
  */
 public final class CronometroCarrera {
